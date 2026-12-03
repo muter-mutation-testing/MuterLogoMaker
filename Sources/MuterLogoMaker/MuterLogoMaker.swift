@@ -1,6 +1,6 @@
 import AppKit
 import ArgumentParser
-import Rainbow
+@preconcurrency import Rainbow
 
 @main
 struct MuterLogoMaker: ParsableCommand {
